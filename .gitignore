@@ -1,0 +1,39 @@
+# Virtual Environment
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large files (not for GitHub)
+*.pth
+*.pkl
+data/
+data_small/
+datasets/
+
+# Image files (too many/large)
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# But keep sample images
+!sample_*.jpg
+!demo_*.jpg
+
+# Training outputs
+training_runs/
+checkpoints/
+
+# Secrets
+.env
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/

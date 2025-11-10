@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "train_samples": 8,
+  "test_samples": 2,
+  "epochs": 10,
+  "best_accuracy": 100.0,
+  "training_time": 7.252990961074829,
+  "classes": [
+    "NORMAL",
+    "PNEUMONIA"
+  ]
+}
